@@ -1,0 +1,17 @@
+/target/
+
+# Local assistant settings and working files
+.[Cc][Oo][Dd][Ee][Xx]*
+.[Cc][Ll][Aa][Uu][Dd][Ee]*
+[Cc][Oo][Dd][Ee][Xx]
+[Cc][Ll][Aa][Uu][Dd][Ee]
+[Cc][Oo][Dd][Ee][Xx].*
+[Cc][Ll][Aa][Uu][Dd][Ee].*
+.agents/
+.mcp.json
+
+# Track only the root README and study notes among Markdown files
+*.[Mm][Dd]
+*.[Mm][Aa][Rr][Kk][Dd][Oo][Ww][Nn]
+!/README.md
+!/study.md

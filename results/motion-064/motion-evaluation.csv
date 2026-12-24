@@ -1,0 +1,4 @@
+model,seed_count,external_frame_mae_deg,held_out_slash_frame_mae_deg
+base,5,11.4454,17.9529
+target_only,5,18.2802,10.3228
+fine_tuned,5,12.7172,8.7218

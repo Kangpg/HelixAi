@@ -1,0 +1,38 @@
+{
+  "experiment": "motion-064",
+  "network": {
+    "inputs": 45,
+    "hidden": 48,
+    "outputs": 5,
+    "parameters": 2453,
+    "optimizer": "Adam",
+    "seeds": [
+      62001,
+      62002,
+      62003,
+      62004,
+      62005
+    ],
+    "batch_size": 32,
+    "base_steps": 3200,
+    "base_lr": 0.002,
+    "fine_tune_steps": 360,
+    "fine_tune_lr": 0.0008,
+    "target_samples_per_fine_tune_batch": 20
+  },
+  "evaluation": {
+    "metric": "Mean absolute error over five angles per frame, averaged over five seeds",
+    "external_frames": 819,
+    "held_out_slash_frames": 36
+  },
+  "transition": {
+    "method": "procedural pose transition with leg IK, existing model-assisted slash",
+    "network_retrained_for_idle": false,
+    "fps": 60,
+    "idle_duration_frames": 96,
+    "windup_frames": 16,
+    "measured_foot_and_toe_joint_drift_mm_during_idle_and_windup": 0.0054,
+    "measured_slash_tip_deviation_mm": 0.0,
+    "measured_return_joint_error_mm_after_translation": 0.0002
+  }
+}
